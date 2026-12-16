@@ -32,6 +32,9 @@
     "@octokit/request-error": "^7.1.1",
     "@octokit/types": "^17.0.0",
     "before-after-hook": "^4.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "openai": "^7.76.0",
     "universal-user-agent": "^7.0.0"
   },
   "devDependencies": {
